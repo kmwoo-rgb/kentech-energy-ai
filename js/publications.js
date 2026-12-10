@@ -4,8 +4,11 @@
  * 프리프린트(arXiv·SSRN)·정오표·중복본은 제외했다.
  * 항목: t 제목 · a 저자 · v 게재지 · y 연도 · k 종류(journal 국제학술지 / conf 국제학술대회 / domestic 국내) · c 피인용 · d DOI
  * 새 논문은 맨 위에 같은 형식으로 추가하면 된다.
+ * 2026-12-10 수기 추가: WSDM '27, Scientific Reports 논문 (OpenAlex 미색인 — 저자·DOI는 확인되면 채울 것)
  */
 window.PUBS = [
+  {"t": "Syndrome-Informed Decoding of Edge Relations", "a": [], "v": "ACM WSDM", "y": 2027, "k": "conf", "c": 0, "d": ""},
+  {"t": "Region-Transferable Adaptive Graph Learning for Potential Wetland Prioritization", "a": [], "v": "Scientific Reports", "y": 2026, "k": "journal", "c": 0, "d": ""},
   {"t": "Dynamic sequential recommendation via lag-aware graph learning", "a": ["Yoonhyuk Choi", "Jiho Choi", "Hawon Shin", "Yumin Lee", "Chanran Kim", "Chongkwon Kim"], "v": "Information Sciences", "y": 2026, "k": "journal", "c": 0, "d": "10.1016/j.ins.2026.124175"},
   {"t": "Identifying heterophilic neighbors via confidence-based subgraph matching for graph neural networks", "a": ["Yoonhyuk Choi", "Chongkwon Kim"], "v": "Artificial Intelligence", "y": 2026, "k": "journal", "c": 0, "d": "10.1016/j.artint.2026.104575"},
   {"t": "LLM-Guided Review Condensation for Text-Convolutional Recommendation", "a": ["Yoonhyuk Choi", "Chongkwon Kim"], "v": "IEEE Access", "y": 2026, "k": "journal", "c": 0, "d": "10.1109/access.2026.3719643"},
