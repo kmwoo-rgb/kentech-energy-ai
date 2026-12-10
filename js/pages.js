@@ -8,7 +8,7 @@
 (function () {
   const PUBS = /** @type {any[]} */ (window.PUBS || []);
   const NEWS = /** @type {any[]} */ (window.NEWS || []);
-  const NOTICES = /** @type {any[]} */ (window.NOTICES || []);
+  const NOTICES = /** @type {any[]} */ (window.NOTICES || []).filter((n) => !n.hidden);
   const ME = 'Chongkwon Kim';
   const KIND = { journal: '국제학술지', conf: '국제학술대회', domestic: '국내' };
   const TAG = { hire: ['채용', 'tag-hire'], recruit: ['모집', 'tag-recruit'] };
@@ -95,7 +95,9 @@
     NOTICES.forEach((n) => (counts[n.tag] = (counts[n.tag] || 0) + 1));
     chips.forEach((b) => {
       const em = b.querySelector('em');
-      if (em) em.textContent = String(counts[/** @type {HTMLElement} */ (b).dataset.tag] || 0);
+      const n = counts[/** @type {HTMLElement} */ (b).dataset.tag] || 0;
+      if (em) em.textContent = String(n);
+      /** @type {HTMLElement} */ (b).hidden = n === 0;
     });
     const render = (tag) => {
       const rows = NOTICES.filter((n) => tag === 'all' || n.tag === tag);

@@ -4,6 +4,7 @@
  *
  * NEWS    : date 게재일 · src 매체 · title 제목 · url 기사 원문
  * NOTICES : date 등록일 · tag 'hire'(채용) | 'recruit'(모집) · src 게시처 · title 제목 · url 원문
+ *           hidden: true 를 붙이면 화면에 표시하지 않음 (지우지 않고 숨김)
  *           until 마감일(선택, 'YYYY-MM-DD') — 지나면 자동으로 '마감' 표시
  */
 window.NEWS = [
@@ -18,8 +19,8 @@ const KENTECH_BOARD = 'https://www.kentech.ac.kr/detail.do?menuurl=jqT3e4f8LlSqy
 window.NOTICES = [
   { date: '2026-12-04', tag: 'hire', src: 'KENTECH 공지', title: '에너지AI연구소 (김종권교수연구실) 산학협력중점교수 초빙 공고_에너지AX', url: KENTECH_BOARD + '7979' },
   { date: '2026-12-04', tag: 'hire', src: 'KENTECH 공지', title: '에너지AI연구소 (김종권교수연구실) 산학협력중점교수 초빙 공고_전남광주지능화혁신', url: KENTECH_BOARD + '7978' },
-  { date: '2026-11-05', tag: 'recruit', src: '에너지AX대학원', title: '2026년 대학원 동계 인턴 모집 (접수 11.5~11.25)', url: 'https://ax.kentech.ac.kr/notice-002.html', until: '2026-11-25' },
-  { date: '2026-11-02', tag: 'recruit', src: '에너지AX대학원', title: '2026 동계 AX 융합 학부인턴 모집 (접수 11.20~12.10)', url: 'https://ax.kentech.ac.kr/notice-001.html', until: '2026-12-10' },
+  { date: '2026-11-05', hidden: true, tag: 'recruit', src: '에너지AX대학원', title: '2026년 대학원 동계 인턴 모집 (접수 11.5~11.25)', url: 'https://ax.kentech.ac.kr/notice-002.html', until: '2026-11-25' },
+  { date: '2026-11-02', hidden: true, tag: 'recruit', src: '에너지AX대학원', title: '2026 동계 AX 융합 학부인턴 모집 (접수 11.20~12.10)', url: 'https://ax.kentech.ac.kr/notice-001.html', until: '2026-12-10' },
   { date: '2026-10-06', tag: 'hire', src: 'KENTECH 공지', title: '에너지AI연구소(김종권교수연구실) 산학협력중점교수 초빙 공고', url: KENTECH_BOARD + '7804' },
   { date: '2026-10-01', tag: 'hire', src: 'KENTECH 공지', title: '에너지AI연구소 (김종권 교수 연구실) 행정연구원 채용 공고', url: KENTECH_BOARD + '7794' },
   { date: '2026-10-01', tag: 'hire', src: 'KENTECH 공지', title: '에너지AI연구소(김종권 교수 연구실) 일반연구원 채용 공고', url: KENTECH_BOARD + '7793' },
