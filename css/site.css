@@ -2,7 +2,7 @@
    김종권 교수 홈페이지 · Chongkwon Kim
    Editorial academic design · KENTECH identity
    Palette : KENTECH 심볼 3색 — Navy #00316C · Blue #007BC8 · Sky #1EB9EF
-   Type    : Noto Serif KR (국문 제목) · Newsreader (영문 세리프)
+   Type    : MaruBuri 마루부리 (국문 제목) · Newsreader (영문 세리프)
              Pretendard (본문) · IBM Plex Mono (연도 · 출처 · 라벨)
    Motif   : KENTECH 심볼의 '계단식 세 막대'
    ========================================================================== */
@@ -26,8 +26,8 @@
   --tint: #f4f7fa;
 
   --f-sans: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
-  --f-serif-ko: 'Noto Serif KR', 'Nanum Myeongjo', serif;
-  --f-serif-en: 'Newsreader', 'Noto Serif KR', Georgia, serif;
+  --f-serif-ko: 'MaruBuri', 'Nanum Myeongjo', serif;
+  --f-serif-en: 'Newsreader', 'MaruBuri', Georgia, serif;
   --f-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
 
   --wrap: 1240px;
@@ -139,7 +139,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .hero-kicker { display: flex; align-items: center; gap: 14px; }
 .hero-name {
   display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.28em;
-  margin-top: 28px; font-family: 'MaruBuri', var(--f-serif-ko); font-weight: 400; color: var(--ink);
+  margin-top: 28px; font-family: var(--f-serif-ko); font-weight: 400; color: var(--ink);
   font-size: clamp(3rem, 6vw, 5.5rem); line-height: 1.1; letter-spacing: -0.04em;
 }
 .hero-title-ko { font-size: 0.46em; font-weight: 300; letter-spacing: -0.02em; color: var(--blue); }
@@ -186,7 +186,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .sec-head { position: relative; }
 .sec-grid > .sec-head { align-self: start; position: sticky; top: calc(var(--head-h) + 40px); }
 .sec-num { display: flex; align-items: center; gap: 12px; font-family: var(--f-mono); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.14em; color: var(--blue); }
-.sec-title { margin-top: 18px; font-family: var(--f-serif-ko); font-size: clamp(2.25rem, 4vw, 3.5rem); font-weight: 700; line-height: 1.2; letter-spacing: -0.04em; color: var(--ink); }
+.sec-title { margin-top: 18px; font-family: var(--f-serif-ko); font-size: clamp(2.25rem, 4vw, 3.5rem); font-weight: 400; line-height: 1.2; letter-spacing: -0.04em; color: var(--ink); }
 .sec-title .en { display: block; margin-top: 6px; font-size: 0.56em; letter-spacing: -0.01em; color: var(--blue); }
 .sec-desc { margin-top: 18px; max-width: 24em; color: var(--muted); font-size: 0.9688rem; }
 .sec-head .more { margin-top: 28px; }
@@ -208,7 +208,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .ledger { border-top: 1px solid var(--ink); }
 .ledger li { display: grid; grid-template-columns: 140px minmax(0, 1fr) minmax(0, 0.9fr); gap: 24px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid var(--line-strong); transition: background 0.25s; }
 .ledger time { font-family: var(--f-serif-en); font-size: 1.75rem; line-height: 1; letter-spacing: -0.03em; color: var(--blue); font-variant-numeric: lining-nums; }
-.ledger strong { font-family: var(--f-serif-ko); font-size: 1.1875rem; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); }
+.ledger strong { font-family: var(--f-serif-ko); font-size: 1.1875rem; font-weight: 600; letter-spacing: -0.02em; color: var(--ink); }
 .ledger span { font-size: 0.9063rem; color: var(--muted); }
 .ledger li.now time { color: var(--navy); }
 .ledger li.now strong::after { content: 'NOW'; margin-left: 10px; padding: 2px 7px; vertical-align: 3px; background: var(--sky); color: #fff; font-family: var(--f-mono); font-size: 0.625rem; font-weight: 600; letter-spacing: 0.1em; }
@@ -228,7 +228,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 /* News + notices (home) */
 .board-pair { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 6vw, 88px); }
 .board-head { display: flex; align-items: end; justify-content: space-between; gap: 16px; padding-bottom: 18px; border-bottom: 2px solid var(--ink); }
-.board-head h2 { font-family: var(--f-serif-ko); font-size: clamp(1.625rem, 2.4vw, 2.125rem); font-weight: 700; letter-spacing: -0.035em; color: var(--ink); line-height: 1.2; }
+.board-head h2 { font-family: var(--f-serif-ko); font-size: clamp(1.625rem, 2.4vw, 2.125rem); font-weight: 600; letter-spacing: -0.035em; color: var(--ink); line-height: 1.2; }
 .board-head h2 .en { display: block; font-size: 0.55em; color: var(--blue); letter-spacing: 0; }
 
 /* --------------------------------------------------------------------------
@@ -291,7 +291,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .crumbs a:hover { color: var(--navy); }
 .crumbs li + li::before { content: '/'; margin-right: 10px; color: var(--faint); }
 .crumbs [aria-current] { color: var(--navy); font-weight: 600; }
-.phead h1 { margin-top: 24px; font-family: var(--f-serif-ko); font-size: clamp(2.75rem, 6vw, 5rem); font-weight: 700; line-height: 1.05; letter-spacing: -0.05em; color: var(--ink); }
+.phead h1 { margin-top: 24px; font-family: var(--f-serif-ko); font-size: clamp(2.75rem, 6vw, 5rem); font-weight: 400; line-height: 1.05; letter-spacing: -0.05em; color: var(--ink); }
 .phead h1 .en { display: block; margin-top: 10px; font-size: 0.46em; letter-spacing: -0.01em; color: var(--blue); }
 .phead p { margin-top: 22px; max-width: 40em; color: var(--muted); }
 .phead .kbars { --kw: clamp(120px, 14vw, 200px); --kh: clamp(18px, 2vw, 28px); --kg: 8px; margin-bottom: 8px; }
@@ -313,7 +313,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .toc .btn { width: 100%; margin-top: 24px; }
 
 .block + .block { margin-top: clamp(64px, 8vw, 104px); }
-.block > h2 { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; font-family: var(--f-serif-ko); font-size: clamp(1.625rem, 2.6vw, 2.125rem); font-weight: 700; letter-spacing: -0.035em; color: var(--ink); line-height: 1.25; }
+.block > h2 { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; font-family: var(--f-serif-ko); font-size: clamp(1.625rem, 2.6vw, 2.125rem); font-weight: 600; letter-spacing: -0.035em; color: var(--ink); line-height: 1.25; }
 .block > h2 .en { margin-left: auto; font-size: 0.6em; color: var(--blue); letter-spacing: 0; }
 .prose p { font-size: 1.0625rem; line-height: 1.9; }
 .prose p + p { margin-top: 18px; }
@@ -327,7 +327,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .bio-photo dl { display: grid; grid-template-columns: 64px 1fr; gap: 8px 14px; margin-top: 22px; font-size: 0.875rem; }
 .bio-photo dt { font-family: var(--f-mono); font-size: 0.6875rem; letter-spacing: 0.08em; color: var(--muted); padding-top: 3px; }
 .bio-photo dd { color: var(--ink); font-weight: 600; }
-.bio-name { font-family: var(--f-serif-ko); font-size: clamp(2.25rem, 4vw, 3.25rem); font-weight: 900; letter-spacing: -0.05em; line-height: 1.1; color: var(--ink); }
+.bio-name { font-family: var(--f-serif-ko); font-size: clamp(2.25rem, 4vw, 3.25rem); font-weight: 400; letter-spacing: -0.05em; line-height: 1.1; color: var(--ink); }
 .bio-name .en { display: block; margin-top: 6px; font-size: 0.5em; letter-spacing: -0.01em; font-weight: 400; color: var(--blue); }
 .bio-role { margin-top: 18px; padding: 14px 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); font-weight: 700; color: var(--navy); }
 .bio .prose { margin-top: 28px; }
@@ -336,14 +336,14 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .role { padding: 26px 28px 28px 0; border-bottom: 1px solid var(--line); }
 .role:nth-child(even) { padding-left: 28px; border-left: 1px solid var(--line); }
 .role time { font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: 0.06em; color: var(--blue); }
-.role h3 { margin-top: 8px; font-family: var(--f-serif-ko); font-size: 1.25rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.45; color: var(--ink); }
+.role h3 { margin-top: 8px; font-family: var(--f-serif-ko); font-size: 1.25rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.45; color: var(--ink); }
 .role p { margin-top: 6px; font-size: 0.9063rem; color: var(--muted); }
 
 .creed { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--ink); }
 .creed li { padding: 28px 28px 32px 0; }
 .creed li + li { padding-left: 28px; border-left: 1px solid var(--line); }
 .creed b { font-family: var(--f-serif-en); font-weight: 400; font-size: 2.5rem; line-height: 1; color: var(--sky); }
-.creed h3 { margin-top: 16px; font-family: var(--f-serif-ko); font-size: 1.25rem; font-weight: 700; color: var(--ink); }
+.creed h3 { margin-top: 16px; font-family: var(--f-serif-ko); font-size: 1.25rem; font-weight: 600; color: var(--ink); }
 .creed p { margin-top: 8px; font-size: 0.9375rem; color: var(--muted); }
 .pullquote { margin-top: 36px; padding: 36px 40px; background: var(--navy-deep); color: #fff; font-family: var(--f-serif-ko); font-size: clamp(1.25rem, 2vw, 1.625rem); font-weight: 500; line-height: 1.65; letter-spacing: -0.02em; }
 .pullquote::before { content: '“'; display: block; height: 0.55em; font-family: var(--f-serif-en); font-size: 3.5em; line-height: 1; color: var(--sky); }
@@ -352,7 +352,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .era { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 32px; padding: 36px 0; border-bottom: 1px solid var(--line); scroll-margin-top: calc(var(--head-h) + 24px); }
 .era-when { font-family: var(--f-mono); font-size: 0.8125rem; letter-spacing: 0.04em; color: var(--blue); }
 .era-when b { display: block; margin-bottom: 6px; font-family: var(--f-serif-en); font-weight: 400; font-size: 2.75rem; line-height: 1; letter-spacing: -0.03em; color: var(--ink); }
-.era h3 { font-family: var(--f-serif-ko); font-size: 1.4375rem; font-weight: 700; letter-spacing: -0.03em; color: var(--ink); }
+.era h3 { font-family: var(--f-serif-ko); font-size: 1.4375rem; font-weight: 600; letter-spacing: -0.03em; color: var(--ink); }
 .era h3 .en { display: block; margin-top: 2px; font-size: 0.78em; color: var(--muted); letter-spacing: 0; }
 .era p { margin-top: 14px; }
 .era .keywords { margin-top: 18px; }
@@ -371,7 +371,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .duo li { padding: 26px 24px 28px 0; border-bottom: 1px solid var(--line); }
 .duo li + li { padding-left: 24px; border-left: 1px solid var(--line); }
 .duo b { font-family: var(--f-mono); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; color: var(--blue); }
-.duo h3 { margin-top: 10px; font-family: var(--f-serif-ko); font-size: 1.1875rem; font-weight: 700; line-height: 1.45; letter-spacing: -0.02em; color: var(--ink); }
+.duo h3 { margin-top: 10px; font-family: var(--f-serif-ko); font-size: 1.1875rem; font-weight: 600; line-height: 1.45; letter-spacing: -0.02em; color: var(--ink); }
 .duo p { margin-top: 8px; font-size: 0.9063rem; color: var(--muted); }
 
 /* --------------------------------------------------------------------------
@@ -382,7 +382,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 
 .chart-box { margin-top: 48px; }
 .chart-top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 18px; }
-.chart-top h3 { font-family: var(--f-serif-ko); font-size: 1.1875rem; font-weight: 700; color: var(--ink); }
+.chart-top h3 { font-family: var(--f-serif-ko); font-size: 1.1875rem; font-weight: 600; color: var(--ink); }
 .chart-top p { font-size: 0.8438rem; color: var(--muted); }
 .chart { position: relative; }
 .chart-plot { position: relative; height: 180px; margin-left: 28px; }
@@ -456,7 +456,7 @@ mark { background: rgba(30, 185, 239, 0.28); color: inherit; padding: 0 1px; }
    -------------------------------------------------------------------------- */
 .foot { position: relative; overflow: hidden; background: var(--navy-deep); color: rgba(255, 255, 255, 0.62); font-size: 0.9063rem; }
 .foot-top { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 1fr); gap: 48px; padding: clamp(64px, 8vw, 104px) 0 56px; }
-.foot-name { font-family: var(--f-serif-ko); font-size: clamp(2rem, 3.4vw, 2.75rem); font-weight: 700; letter-spacing: -0.04em; line-height: 1.15; color: #fff; }
+.foot-name { font-family: var(--f-serif-ko); font-size: clamp(2rem, 3.4vw, 2.75rem); font-weight: 400; letter-spacing: -0.04em; line-height: 1.15; color: #fff; }
 .foot-name .en { display: block; margin-top: 4px; font-size: 0.52em; color: var(--sky); letter-spacing: 0; }
 .foot-addr { margin-top: 22px; line-height: 1.8; }
 .foot h2 { margin-bottom: 14px; font-family: var(--f-mono); font-size: 0.6875rem; font-weight: 500; letter-spacing: 0.16em; color: var(--sky); }
@@ -495,7 +495,7 @@ mark { background: rgba(30, 185, 239, 0.28); color: inherit; padding: 0 1px; }
   .sheet.open { visibility: visible; opacity: 1; transform: none; }
   .sheet ol { counter-reset: s; padding: 8px 0 20px; }
   .sheet li { counter-increment: s; }
-  .sheet a { display: flex; align-items: baseline; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); font-family: var(--f-serif-ko); font-size: 1.375rem; font-weight: 700; color: var(--ink); }
+  .sheet a { display: flex; align-items: baseline; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); font-family: var(--f-serif-ko); font-size: 1.375rem; font-weight: 600; color: var(--ink); }
   .sheet a::before { content: counter(s, decimal-leading-zero); font-family: var(--f-mono); font-size: 0.75rem; font-weight: 500; color: var(--blue); }
   .sheet a .en { margin-left: auto; font-size: 0.875rem; color: var(--muted); font-weight: 400; }
   .sheet a[aria-current='page'] { color: var(--blue); }
