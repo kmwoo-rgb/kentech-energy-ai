@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>공지사항 · Notices | 김종권 교수 · Chongkwon Kim</title>
+  <meta name="description" content="김종권 교수 연구실 채용과 모집 공지.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="assets/images/kentech_symbol.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Noto+Serif+KR:wght@400;500;600;700;900&display=swap">
+  <link rel="stylesheet" href="css/site.css?v=20261210b">
+</head>
+<body class="page-notice" data-desc="연구실 채용과 대학원 인턴·학생 모집 소식입니다. 제목을 누르면 원문 공고로 이동합니다.">
+  <div id="site-head"></div>
+  <div id="site-phead"></div>
+
+  <main id="main" class="page">
+    <div class="wrap">
+      <div class="list-tools">
+        <div class="chips" id="noticeChips" role="group" aria-label="공지 분류">
+          <button type="button" data-tag="all" aria-pressed="true">전체<em></em></button>
+          <button type="button" data-tag="hire" aria-pressed="false">채용<em></em></button>
+          <button type="button" data-tag="recruit" aria-pressed="false">모집<em></em></button>
+        </div>
+        <p class="count" id="noticeCount"></p>
+      </div>
+      <ul class="notice-list" id="noticeList"></ul>
+      <p class="note">채용 공고는 한국에너지공과대학교 공지사항, 인턴 모집은 에너지AX대학원 홈페이지의 원문으로 연결됩니다.</p>
+    </div>
+  </main>
+
+  <div id="site-foot"></div>
+  <script src="js/site.js?v=20261210b"></script>
+  <script src="js/news.js?v=20261210b"></script>
+  <script src="js/pages.js?v=20261210b"></script>
+</body>
+</html>
