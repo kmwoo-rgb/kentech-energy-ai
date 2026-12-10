@@ -106,10 +106,10 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .brand img { width: auto; height: 42px; }
 .nav ul { display: flex; gap: 6px; }
 .nav a {
-  position: relative; display: block; padding: 10px 14px; font-size: 0.9688rem; font-weight: 600; color: var(--text); transition: color 0.2s;
+  position: relative; display: block; padding: 10px 16px; font-size: 1.125rem; font-weight: 600; color: var(--text); transition: color 0.2s;
 }
 .nav a::after {
-  content: ''; position: absolute; left: 14px; right: 14px; bottom: 2px; height: 2px; background: var(--sky);
+  content: ''; position: absolute; left: 16px; right: 16px; bottom: 2px; height: 2px; background: var(--sky);
   transform: scaleX(0); transform-origin: left; transition: transform 0.35s var(--ease);
 }
 .nav a:hover { color: var(--ink); }
