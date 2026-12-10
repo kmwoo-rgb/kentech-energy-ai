@@ -25,10 +25,10 @@
   --paper: #ffffff;
   --tint: #f4f7fa;
 
-  --f-sans: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --f-sans: 'MaruBuri', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
   --f-serif-ko: 'MaruBuri', 'Nanum Myeongjo', serif;
   --f-serif-en: 'Newsreader', 'MaruBuri', Georgia, serif;
-  --f-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --f-mono: 'IBM Plex Mono', 'MaruBuri', ui-monospace, 'SFMono-Regular', Menlo, monospace;
 
   --wrap: 1240px;
   --gutter: clamp(20px, 4vw, 48px);
