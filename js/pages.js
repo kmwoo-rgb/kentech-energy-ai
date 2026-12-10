@@ -79,9 +79,8 @@
       .join('');
   }
 
-  /* 프로젝트 페이지 ----------------------------------------------------- */
-  const projNow = $('#projNow');
-  if (projNow && window.PROJECTS) {
+  /* 프로젝트 (홈 · 프로젝트 페이지) ------------------------------------- */
+  if (window.PROJECTS) {
     const yr = TODAY.slice(0, 4);
     const isDone = (p) => !!p.to && p.to.slice(0, 4) < yr;
     const list = window.PROJECTS.slice().sort((a, b) => b.from.localeCompare(a.from));
@@ -92,14 +91,21 @@
       </li>`;
     const now = list.filter((p) => !isDone(p));
     const done = list.filter(isDone);
-    projNow.innerHTML = now.map((p) => item(p, false)).join('');
-    const pd = $('#projDone');
-    if (pd) pd.innerHTML = done.map((p) => item(p, true)).join('');
-    const pg = $('#projDoneGroup');
-    if (pg) pg.hidden = done.length === 0;
-    const c = $('#projCount');
-    const lead = list.filter((p) => p.role === '연구책임자').length;
-    if (c) c.innerHTML = done.length ? `전체 <b>${list.length}</b>건 · 수행중 <b>${now.length}</b> · 완료 <b>${done.length}</b> · 연구책임자 <b>${lead}</b>` : `수행 중 <b>${now.length}</b>건`;
+
+    const homeProj = $('#homeProjects');
+    if (homeProj) homeProj.innerHTML = now.map((p) => item(p, false)).join('');
+
+    const projNow = $('#projNow');
+    if (projNow) {
+      projNow.innerHTML = now.map((p) => item(p, false)).join('');
+      const pd = $('#projDone');
+      if (pd) pd.innerHTML = done.map((p) => item(p, true)).join('');
+      const pg = $('#projDoneGroup');
+      if (pg) pg.hidden = done.length === 0;
+      const lead = list.filter((p) => p.role === '연구책임자').length;
+      const c = $('#projCount');
+      if (c) c.innerHTML = done.length ? `전체 <b>${list.length}</b>건 · 수행중 <b>${now.length}</b> · 완료 <b>${done.length}</b> · 연구책임자 <b>${lead}</b>` : `수행 중 <b>${now.length}</b>건`;
+    }
   }
 
   /* 관련기사 페이지 ----------------------------------------------------- */
