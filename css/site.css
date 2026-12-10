@@ -279,6 +279,19 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .page-notice .n-meta { grid-column: 2 / -1; grid-row: 1; }
 .page-notice .n-title { grid-column: 2; grid-row: 2; font-size: 1.0938rem; }
 .page-notice .n-date { grid-column: 3; grid-row: 2; }
+.proj-group + .proj-group { margin-top: 56px; }
+.proj-h { margin-top: 36px; padding-bottom: 14px; border-bottom: 1px solid var(--line-strong); font-family: var(--f-serif-ko); font-size: 1.5rem; font-weight: 600; letter-spacing: -0.03em; color: var(--ink); }
+.proj-h .en { margin-left: 12px; font-family: var(--f-serif-en); font-style: italic; font-size: 0.75em; font-weight: 400; color: var(--blue); }
+.proj-list li { border-bottom: 1px solid var(--line); }
+.proj-item { display: grid; grid-template-columns: 168px minmax(0, 1fr) auto; gap: 8px 24px; align-items: baseline; padding: 26px 0; }
+.pj-period { font-family: var(--f-mono); font-size: 0.875rem; color: var(--navy); white-space: nowrap; }
+.pj-period i { margin: 0 6px; font-style: normal; color: var(--faint); }
+.pj-title { display: block; font-family: var(--f-serif-ko); font-size: 1.1875rem; font-weight: 600; line-height: 1.55; letter-spacing: -0.02em; color: var(--ink); }
+.pj-desc { display: block; margin-top: 6px; font-size: 0.9063rem; line-height: 1.65; color: var(--muted); }
+.pj-side { display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+.pj-role { font-size: 0.875rem; font-weight: 600; color: var(--blue); }
+.pj-amt { min-width: 96px; font-family: var(--f-mono); font-size: 0.875rem; color: var(--navy); text-align: right; }
+@media (max-width: 600px) { .pj-amt { min-width: 0; } }
 .empty { padding: 64px 0; text-align: center; color: var(--muted); }
 .note { margin-top: 24px; font-size: 0.875rem; color: var(--muted); }
 .note a { color: var(--blue); font-weight: 600; }
@@ -556,6 +569,8 @@ mark { background: rgba(30, 185, 239, 0.28); color: inherit; padding: 0 1px; }
   .press-item .arrow { grid-column: 2; grid-row: 1 / span 2; }
   .page-notice .notice-item { grid-template-columns: minmax(0, 1fr) auto; }
   .page-notice .n-no { display: none; }
+  .proj-item { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 22px 0; }
+  .pj-side { grid-row: 1; }
   .page-notice .n-meta { grid-column: 1 / -1; }
   .page-notice .n-title { grid-column: 1; }
   .page-notice .n-date { grid-column: 2; }

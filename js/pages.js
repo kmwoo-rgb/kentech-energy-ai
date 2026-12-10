@@ -79,6 +79,29 @@
       .join('');
   }
 
+  /* 프로젝트 페이지 ----------------------------------------------------- */
+  const projNow = $('#projNow');
+  if (projNow && window.PROJECTS) {
+    const yr = TODAY.slice(0, 4);
+    const isDone = (p) => !!p.to && p.to.slice(0, 4) < yr;
+    const list = window.PROJECTS.slice().sort((a, b) => b.from.localeCompare(a.from));
+    const item = (p, done) => `<li class="proj-item">
+        <span class="pj-period">${esc(p.from)}<i aria-hidden="true">—</i>${p.to ? esc(p.to) : '현재'}</span>
+        <div><strong class="pj-title">${esc(p.t)}</strong>${p.d ? `<span class="pj-desc">${esc(p.d)}</span>` : ''}</div>
+        <span class="pj-side"><span class="tag ${done ? 'tag-closed' : 'tag-open'}">${done ? '완료' : '수행중'}</span><span class="pj-role">${esc(p.role)}</span>${p.amt ? `<span class="pj-amt">${esc(p.amt)}</span>` : ''}</span>
+      </li>`;
+    const now = list.filter((p) => !isDone(p));
+    const done = list.filter(isDone);
+    projNow.innerHTML = now.map((p) => item(p, false)).join('');
+    const pd = $('#projDone');
+    if (pd) pd.innerHTML = done.map((p) => item(p, true)).join('');
+    const pg = $('#projDoneGroup');
+    if (pg) pg.hidden = done.length === 0;
+    const c = $('#projCount');
+    const lead = list.filter((p) => p.role === '연구책임자').length;
+    if (c) c.innerHTML = done.length ? `전체 <b>${list.length}</b>건 · 수행중 <b>${now.length}</b> · 완료 <b>${done.length}</b> · 연구책임자 <b>${lead}</b>` : `수행 중 <b>${now.length}</b>건`;
+  }
+
   /* 관련기사 페이지 ----------------------------------------------------- */
   const pressList = $('#pressList');
   if (pressList) {

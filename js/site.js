@@ -13,6 +13,7 @@
     { href: 'about.html', label: '소개', en: 'About' },
     { href: 'cv.html', label: '이력', en: 'Curriculum Vitae' },
     { href: 'publications.html', label: '실적', en: 'Publications' },
+    { href: 'projects.html', label: '프로젝트', en: 'Projects' },
     { href: 'press.html', label: '관련기사', en: 'In the News' },
     { href: 'notice.html', label: '공지사항', en: 'Notices' },
   ];
