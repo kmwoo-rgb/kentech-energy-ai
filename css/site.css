@@ -140,9 +140,9 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .hero-name {
   display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.28em;
   margin-top: 28px; font-family: var(--f-serif-ko); font-weight: 900; color: var(--ink);
-  font-size: clamp(4rem, 9.5vw, 8.5rem); line-height: 1; letter-spacing: -0.055em;
+  font-size: clamp(3rem, 6vw, 5.5rem); line-height: 1.05; letter-spacing: -0.05em;
 }
-.hero-title-ko { font-size: 0.4em; font-weight: 700; letter-spacing: -0.03em; color: var(--blue); }
+.hero-title-ko { font-size: 0.48em; font-weight: 700; letter-spacing: -0.03em; color: var(--blue); }
 .hero-lead {
   margin-top: 36px; max-width: 30em; font-family: var(--f-serif-ko); font-size: clamp(1.125rem, 1rem + 0.45vw, 1.375rem); font-weight: 400; line-height: 1.8; letter-spacing: 0; color: var(--text);
 }
