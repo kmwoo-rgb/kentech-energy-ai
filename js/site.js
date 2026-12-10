@@ -18,7 +18,7 @@
     { href: 'notice.html', label: '공지사항', en: 'Notices' },
   ];
   const AFFIL = [
-    { label: '에너지AI연구소', url: 'https://kmwoo-rgb.github.io/kentech-ai/' },
+    { label: '에너지AI연구소', url: 'https://ai.kentech.ac.kr/' },
     { label: '에너지AX대학원', url: 'https://ax.kentech.ac.kr' },
     { label: '전남광주지능화혁신연구센터', url: 'https://jnax.kentech.ac.kr' },
     { label: '한국에너지공과대학교', url: 'https://www.kentech.ac.kr' },
