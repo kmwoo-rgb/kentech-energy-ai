@@ -614,6 +614,6 @@ mark { background: rgba(30, 185, 239, 0.28); color: inherit; padding: 0 1px; }
 .collab .role:hover { background: var(--tint); }
 .collab .role h3 .en { display: block; margin-top: 2px; font-family: var(--f-serif-en); font-size: 0.8em; font-weight: 400; color: var(--blue); }
 .collab-link { display: inline-block; margin-top: 16px; font-size: 0.875rem; font-weight: 600; color: var(--blue); border-bottom: 1px solid currentColor; }
-.collab-univ { display: inline-flex; align-items: baseline; gap: 8px; padding: 7px 14px; background: var(--navy); color: #fff; font-size: 1.125rem; font-weight: 700; letter-spacing: -0.01em; }
-.collab-univ small { font-family: var(--f-mono); font-size: 0.6875rem; font-weight: 500; letter-spacing: 0.04em; color: var(--sky); }
+.collab-univ { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 12px; width: 100%; padding: 9px 18px; background: var(--navy); color: #fff; font-size: 1.125rem; font-weight: 700; letter-spacing: -0.01em; }
+.collab-univ small { margin-left: auto; white-space: nowrap; font-family: var(--f-mono); font-size: 0.6875rem; font-weight: 500; letter-spacing: 0; color: var(--sky); }
 .collab .role h3 { margin-top: 16px; }
