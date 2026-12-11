@@ -608,3 +608,9 @@ mark { background: rgba(30, 185, 239, 0.28); color: inherit; padding: 0 1px; }
   body { font-size: 11pt; }
   a { color: inherit; }
 }
+
+/* 연구협업 */
+.collab .role { display: block; padding: 26px 28px 28px; color: inherit; text-decoration: none; transition: background 0.3s var(--ease); }
+.collab .role:hover { background: var(--tint); }
+.collab .role h3 .en { display: block; margin-top: 2px; font-family: var(--f-serif-en); font-size: 0.8em; font-weight: 400; color: var(--blue); }
+.collab-link { display: inline-block; margin-top: 16px; font-size: 0.875rem; font-weight: 600; color: var(--blue); border-bottom: 1px solid currentColor; }

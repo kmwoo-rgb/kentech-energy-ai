@@ -5,6 +5,8 @@
  * 항목: t 제목 · a 저자 · v 게재지 · y 연도 · k 종류(journal 국제학술지 / conf 국제학술대회 / domestic 국내) · c 피인용 · d DOI
  * 새 논문은 맨 위에 같은 형식으로 추가하면 된다.
  * 2026-12-10 수기 추가: WSDM '27, Scientific Reports 논문 (OpenAlex 미색인 — 저자·DOI는 확인되면 채울 것)
+ * 2026-12-11 수기 추가: 연구실 제공 2021년 이후 논문 목록(Paper_list.hwp)과 대조해 빠진 3편 추가
+ *   (UAI 2025, UAI 2023, Frontiers in Graph ML 워크숍 — 저자는 확인되면 채울 것)
  */
 window.PUBS = [
   {"t": "Syndrome-Informed Decoding of Edge Relations", "a": [], "v": "ACM WSDM", "y": 2027, "k": "conf", "c": 0, "d": ""},
@@ -18,6 +20,7 @@ window.PUBS = [
   {"t": "Beyond Binary: Improving Signed Message Passing in Graph Neural Networks for Multi-Class Graphs", "a": ["Yoonhyuk Choi", "Taewook Ko", "Jiho Choi", "Chongkwon Kim"], "v": "IEEE Transactions on Pattern Analysis and Machine Intelligence", "y": 2025, "k": "journal", "c": 9, "d": "10.1109/tpami.2025.3581218"},
   {"t": "Generalization of Knowledge Transfer With User Reviews for Cross-Domain Recommendation", "a": ["Yoonhyuk Choi", "Chongkwon Kim"], "v": "IEEE Access", "y": 2025, "k": "journal", "c": 3, "d": "10.1109/access.2025.3616497"},
   {"t": "Hierarchical Hyperbolic Embeddings for Review-Driven Cross-Domain Recommendation", "a": ["Yoonhyuk Choi", "Chongkwon Kim"], "v": "IEEE Access", "y": 2025, "k": "journal", "c": 1, "d": "10.1109/access.2025.3634134"},
+  {"t": "Selective Blocking for Message-Passing Neural Networks on Heterophilic Graphs", "a": [], "v": "UAI", "y": 2025, "k": "conf", "c": 0, "d": ""},
   {"t": "Comparison of Network Traffic Forecasting Schemes", "a": ["Chaeran Kim", "Chongkwon Kim"], "v": "ICOIN", "y": 2025, "k": "conf", "c": 1, "d": "10.1109/icoin63865.2025.10993156"},
   {"t": "Detection of Child Abuse Using LLM and XGBoost", "a": ["Junghyun Lee", "Chae-Ran Kim", "Chongkwon Kim"], "v": "ICUFN", "y": 2025, "k": "conf", "c": 1, "d": "10.1109/icufn65838.2025.11170003"},
   {"t": "Mitigating Overfitting in Graph Neural Networks via Feature and Hyperplane Perturbation", "a": ["Yoonhyuk Choi", "Jiho Choi", "Taewook Ko", "Chongkwon Kim"], "v": "ACM WSDM", "y": 2025, "k": "conf", "c": 7, "d": "10.1145/3701551.3703487"},
@@ -26,10 +29,12 @@ window.PUBS = [
   {"t": "COCKTAIL: Video streaming QoE optimization with chunk replacement and guided learning", "a": ["A-Hyun Lee", "Hyeongho Bae", "Chongkwon Kim"], "v": "Computer Communications", "y": 2024, "k": "journal", "c": 4, "d": "10.1016/j.comcom.2024.01.014"},
   {"t": "Design of User Behavior-aware Video Chunk Caching Strategy at Network Edge", "a": ["A-Hyun Lee", "Taewook Ko", "Chongkwon Kim"], "v": "ICUFN", "y": 2024, "k": "conf", "c": 1, "d": "10.1109/icufn61752.2024.10625477"},
   {"t": "Precipitation Nowcasting with Graph Neural Network and Gated Recurrent Units", "a": ["Soobin Park", "Yoonhyuk Choi", "Chongkwon Kim"], "v": "ICOIN", "y": 2024, "k": "conf", "c": 5, "d": "10.1109/icoin59985.2024.10572062"},
+  {"t": "Universal Graph Contrastive Learning with a Novel Laplacian Perturbation", "a": [], "v": "UAI (PMLR)", "y": 2023, "k": "conf", "c": 0, "d": ""},
   {"t": "A spectral graph convolution for signed directed graphs via magnetic Laplacian", "a": ["Taewook Ko", "Yoonhyuk Choi", "Chongkwon Kim"], "v": "Neural Networks", "y": 2023, "k": "journal", "c": 44, "d": "10.1016/j.neunet.2023.05.009"},
   {"t": "Aspect-oriented unsupervised social link inference on user trajectory data", "a": ["Hyungho Byun", "Younhyuk Choi", "Chongkwon Kim"], "v": "Information Sciences", "y": 2023, "k": "journal", "c": 10, "d": "10.1016/j.ins.2023.01.022"},
   {"t": "Finding Heterophilic Neighbors via Confidence-based Subgraph Matching for Semi-supervised Node Classification", "a": ["Yoonhyuk Choi", "Jiho Choi", "Taewook Ko", "Hyungho Byun", "Chongkwon Kim"], "v": "ACM CIKM", "y": 2022, "k": "conf", "c": 25, "d": "10.1145/3511808.3557324"},
   {"t": "Review-Based Domain Disentanglement without Duplicate Users or Contexts for Cross-Domain Recommendation", "a": ["Yoonhyuk Choi", "Jiho Choi", "Taewook Ko", "Hyungho Byun", "Chongkwon Kim"], "v": "ACM CIKM", "y": 2022, "k": "conf", "c": 38, "d": "10.1145/3511808.3557434"},
+  {"t": "Adaptive Self-Interference Control for Large Heterophilic Graphs", "a": [], "v": "The 2nd Frontiers in Graph Machine Learning for the Large Model Era", "y": 2022, "k": "conf", "c": 0, "d": ""},
   {"t": "VHAS: Video Highlight based Adaptive Streaming", "a": ["Hangyeol Hong", "Hye-Rin Kim", "Chongkwon Kim"], "v": "ICOIN", "y": 2022, "k": "conf", "c": 0, "d": "10.1109/icoin53446.2022.9687225"},
   {"t": "Deep Reinforcement Learning based MCS Decision Model", "a": ["Ahyun Lee", "Hyeongho Bae", "Young-Ky Kim", "Chongkwon Kim"], "v": "Journal of KIISE", "y": 2022, "k": "domestic", "c": 1, "d": "10.5626/jok.2022.49.8.663"},
   {"t": "Dynamic graph convolutional networks with attention mechanism for rumor detection on social media", "a": ["Jiho Choi", "Taewook Ko", "Younhyuk Choi", "Hyungho Byun", "Chongkwon Kim"], "v": "PLoS ONE", "y": 2021, "k": "journal", "c": 94, "d": "10.1371/journal.pone.0256039"},
